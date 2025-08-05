@@ -1,5 +1,3 @@
-import propTypes from "prop-types";
-
 function Student(props) {
   return (
     <div className="student">
