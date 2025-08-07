@@ -1,3 +1,4 @@
+//LEARNING COMPONENT
 import Header from "./Header.jsx";
 import Footer from "./Footer.jsx";
 import Button from "./Button.jsx";
@@ -7,8 +8,12 @@ import UserGreeting from "./UserGreeting.jsx";
 import List from "./List.jsx";
 import PP from "./ProfilePicture.jsx";
 import MyComponent from "./MyComponent.jsx";
-import Counter from "./Counter.jsx";
 import Delivery from "./Delivery.jsx";
+import Car from "./Car.jsx";
+
+//PRACTICE COMPONENT (PROGRAM)
+import Counter from "./Counter.jsx";
+import ColorPicker from "./ColorPicker.jsx";
 
 function App() {
   // const fruits = [
@@ -34,19 +39,35 @@ function App() {
       {/* uncomment below jsx.element to see the code */}
 
       {/* <UserGreeting isLoggedIn={false} username="Zakt"></UserGreeting> */}
+
       {/* <Card></Card> */}
+
       {/* <Button></Button> */}
+
       {/* <Student name="Akhsan" age={30} isStudent={true}></Student> */}
+
       {/* <Student name="Bani" age={19} isStudent={false}></Student> */}
+
       {/* <Student name="Dimas" age={30} isStudent={false}></Student> */}
+
       {/* {fruits.length > 0 && <List items={fruits} category="Fruits"></List>} */}
+
       {/* {vegetables.length > 0 && (
         <List items={vegetables} category="Vegetables"></List>
       )} */}
+
       {/* <PP></PP> */}
+
       {/* <MyComponent></MyComponent> */}
+
+      {/* COUNTER PROGRAM */}
       {/* <Counter></Counter> */}
-      <Delivery></Delivery>
+
+      {/* <Delivery></Delivery> */}
+
+      {/* COLOR PICKER PROGRAM  */}
+      {/* <ColorPicker></ColorPicker> */}
+      <Car></Car>
 
       <Footer></Footer>
     </>
