@@ -10,6 +10,7 @@ import PP from "./ProfilePicture.jsx";
 import MyComponent from "./MyComponent.jsx";
 import Delivery from "./Delivery.jsx";
 import Car from "./Car.jsx";
+import Cars from "./Cars.jsx";
 
 //PRACTICE COMPONENT (PROGRAM)
 import Counter from "./Counter.jsx";
@@ -67,7 +68,10 @@ function App() {
 
       {/* COLOR PICKER PROGRAM  */}
       {/* <ColorPicker></ColorPicker> */}
-      <Car></Car>
+
+      {/* <Car></Car> */}
+
+      <Cars></Cars>
 
       <Footer></Footer>
     </>
