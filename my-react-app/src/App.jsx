@@ -15,6 +15,7 @@ import Cars from "./Cars.jsx";
 //PRACTICE COMPONENT (PROGRAM)
 import Counter from "./Counter.jsx";
 import ColorPicker from "./ColorPicker.jsx";
+import ToDoList from "./ToDoList.jsx";
 
 function App() {
   // const fruits = [
@@ -35,7 +36,7 @@ function App() {
 
   return (
     <>
-      <Header></Header>
+      {/* <Header></Header> */}
 
       {/* uncomment below jsx.element to see the code */}
 
@@ -71,9 +72,12 @@ function App() {
 
       {/* <Car></Car> */}
 
-      <Cars></Cars>
+      {/* <Cars></Cars> */}
 
-      <Footer></Footer>
+      {/* TO DO LIST PROGRAM */}
+      <ToDoList></ToDoList>
+
+      {/* <Footer></Footer> */}
     </>
   );
 }
