@@ -11,6 +11,7 @@ import MyComponent from "./MyComponent.jsx";
 import Delivery from "./Delivery.jsx";
 import Car from "./Car.jsx";
 import Cars from "./Cars.jsx";
+import UseEffect from "./UseEffect.jsx";
 
 //PRACTICE COMPONENT (PROGRAM)
 import Counter from "./Counter.jsx";
@@ -75,7 +76,9 @@ function App() {
       {/* <Cars></Cars> */}
 
       {/* TO DO LIST PROGRAM */}
-      <ToDoList></ToDoList>
+      {/* <ToDoList></ToDoList> */}
+
+      <UseEffect></UseEffect>
 
       {/* <Footer></Footer> */}
     </>
