@@ -1,22 +1,23 @@
 //LEARNING COMPONENT
-import Header from "./Header.jsx";
-import Footer from "./Footer.jsx";
-import Button from "./Button.jsx";
-import Card from "./Card.jsx";
-import Student from "./Student.jsx";
-import UserGreeting from "./UserGreeting.jsx";
-import List from "./List.jsx";
-import PP from "./ProfilePicture.jsx";
-import MyComponent from "./MyComponent.jsx";
-import Delivery from "./Delivery.jsx";
-import Car from "./Car.jsx";
-import Cars from "./Cars.jsx";
-import UseEffect from "./UseEffect.jsx";
+import Header from "./learn-component/Header.jsx";
+import Footer from "./learn-component/Footer.jsx";
+import Button from "./learn-component/Button.jsx";
+import Card from "./learn-component/Card.jsx";
+import Student from "./learn-component/Student.jsx";
+import UserGreeting from "./learn-component/UserGreeting.jsx";
+import List from "./learn-component/List.jsx";
+import PP from "./learn-component/ProfilePicture.jsx";
+import MyComponent from "./learn-component/MyComponent.jsx";
+import Delivery from "./learn-component/Delivery.jsx";
+import Car from "./learn-component/Car.jsx";
+import Cars from "./learn-component/Cars.jsx";
+import UseEffect from "./learn-component/UseEffect.jsx";
+import ComponentA from "./learn-component/ComponentA.jsx";
 
 //PRACTICE COMPONENT (PROGRAM)
-import Counter from "./Counter.jsx";
-import ColorPicker from "./ColorPicker.jsx";
-import ToDoList from "./ToDoList.jsx";
+import Counter from "./practice-component/Counter.jsx";
+import ColorPicker from "./practice-component/ColorPicker.jsx";
+import ToDoList from "./practice-component/ToDoList.jsx";
 
 function App() {
   // const fruits = [
@@ -78,7 +79,9 @@ function App() {
       {/* TO DO LIST PROGRAM */}
       {/* <ToDoList></ToDoList> */}
 
-      <UseEffect></UseEffect>
+      {/* <UseEffect></UseEffect> */}
+
+      <ComponentA></ComponentA>
 
       {/* <Footer></Footer> */}
     </>

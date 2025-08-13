@@ -1,4 +1,4 @@
-import pic from "./assets/johan-beer.jpeg";
+import pic from "../assets/johan-beer.jpeg";
 
 function Card() {
   return (
